@@ -14,7 +14,7 @@ const conteudo = computed(() => {
         case 'concluida':
             return { emoji: '🌱', titulo: 'Ainda nada concluído', texto: 'A primeira vitória do dia está logo ali.' }
         default:
-            return { emoji: '🐰', titulo: 'Seu dia está livrinho', texto: 'Toque em “Nova tarefa” para começar.' }
+            return { emoji: '🌷', titulo: 'Seu dia está livrinho', texto: 'Toque em “Nova tarefa” para começar.' }
     }
 })
 </script>

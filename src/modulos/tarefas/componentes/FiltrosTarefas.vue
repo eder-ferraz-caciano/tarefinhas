@@ -6,7 +6,7 @@ const filtro = defineModel<FiltroTarefa>({ required: true })
 
 // Abas disponíveis
 const abas: { valor: FiltroTarefa; rotulo: string; emoji: string }[] = [
-    { valor: 'todas', rotulo: 'Todas', emoji: '🌈' },
+    { valor: 'todas', rotulo: 'Todas', emoji: '💖' },
     { valor: 'afazer', rotulo: 'A fazer', emoji: '📝' },
     { valor: 'pausada', rotulo: 'Pausadas', emoji: '⏸️' },
     { valor: 'concluida', rotulo: 'Concluídas', emoji: '✅' },
