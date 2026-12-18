@@ -33,26 +33,27 @@ const abas: { valor: FiltroTarefa; rotulo: string; emoji: string }[] = [
 
 <style scoped>
 /* #region Filtros */
-/* Faixa de pílulas que rola de lado no celular */
+/* Grade 2x2 no celular, uma linha no desktop: nunca estoura a tela */
 .filtros-tarefas {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
-    margin: 0 -18px;
-    padding: 4px 18px 8px;
-    overflow-x: auto;
-    scrollbar-width: none;
 }
 
-.filtros-tarefas::-webkit-scrollbar {
-    display: none;
+@media (min-width: 560px) {
+    .filtros-tarefas {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
 .filtros-tarefas__aba {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 6px;
-    flex-shrink: 0;
-    padding: 9px 12px 9px 14px;
+    min-width: 0;
+    padding: 9px 10px;
+    white-space: nowrap;
     border: 2px solid var(--borda);
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.85);
